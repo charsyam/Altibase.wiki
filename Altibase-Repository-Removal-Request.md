@@ -1,4 +1,4 @@
-Dear Steve,
+Dear Charsyam,
 
 I hope this finds you well. I'm reaching out to let you know that Altibase has made the decision to close its Altibase 7.1 Open-source edition. As a result, we kindly request that you delete your forked repository of Altibase.
 
